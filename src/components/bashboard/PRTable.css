@@ -1,0 +1,14 @@
+/* PRTable.css */
+tbody tr:hover td {
+  background: #fafafa;
+}
+
+input:focus,
+select:focus {
+  border-color: #7F77DD !important;
+  box-shadow: 0 0 0 2px rgba(127, 119, 221, 0.15);
+}
+
+button:hover {
+  background: #f5f5f5 !important;
+}
